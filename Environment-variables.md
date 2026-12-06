@@ -100,7 +100,7 @@ exporting. This is an experiment: animated models are not replaced.
 ### Raspberry Pi 5
 
 - Releases up to 0.1.19 stop with `Limit 'max_color_attachments' value 8 is better than allowed 4` on the Pi 5's
-  graphics (V3D). The release after 0.1.19 fixes this; no switch is needed then.
+  graphics (V3D). 0.1.20 fixes this; no switch is needed.
 - With 0.1.19 or older, the only way past it is `MAO_SOFTWARE_GPU=1`, which is too slow to play but shows the client
   starting.
 - Use the `linux-aarch64` AppImage or `.tar.gz`. The Pi needs Raspberry Pi OS (or another distribution) with Mesa's
