@@ -6,6 +6,7 @@ installed copy of the game and comes with no game files of its own.
 ## Pages
 
 - [[Common issues]]: what to do when the client will not start, finds no graphics device, cannot find the game, and so on.
+- [[Environment variables]]: custom textures and models, and graphics switches for the Raspberry Pi and other small devices.
 - [[Where files are kept]]: settings, crash log, screenshots and chat logs.
 - [[Reporting a problem]]: what to send with a bug report.
 

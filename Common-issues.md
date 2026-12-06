@@ -57,7 +57,8 @@ Limit 'max_color_attachments' value 8 is better than allowed 4
 
 The graphics device has smaller limits than the client asked for. This was seen on the Raspberry Pi 5 with 0.1.19
 and earlier. From the release after 0.1.19 the client asks only for what the device has and draws within it. Update,
-and if it still happens, report it with the full message.
+and if it still happens, report it with the full message. See [[Environment variables]] for the Raspberry Pi's
+graphics switches and the settings that help there.
 
 ## No graphics device, or the wrong one is used
 

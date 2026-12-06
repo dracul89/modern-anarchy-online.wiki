@@ -1,6 +1,7 @@
 **[[Home]]**
 
 - [[Common issues]]
+- [[Environment variables]]
 - [[Where files are kept]]
 - [[Reporting a problem]]
 
